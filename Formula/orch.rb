@@ -1,25 +1,25 @@
 class Orch < Formula
   desc "Agent orchestration tools"
   homepage "https://github.com/combinaut/ai-agent-orchestration"
-  version "1.3.1"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/combinaut/ai-agent-orchestration/releases/download/v1.3.1/orch-aarch64-apple-darwin"
-      sha256 "b8652eadb58dd3af6506531ed6647dc17ac11a3e3a13293a2f0a9b1c67f93bfb"
+      url "https://github.com/combinaut/ai-agent-orchestration/releases/download/v1.4.0/orch-aarch64-apple-darwin"
+      sha256 "8b0e720c9d073aa7025789a8b3f7deb6c7876f8778b0543a692d24110ca959be"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/combinaut/ai-agent-orchestration/releases/download/v1.3.1/orch-aarch64-unknown-linux-gnu"
-      sha256 "1657675a2f5a4dc46ed12b9d862fb07930fc87570c5b59af810086bd109446a4"
+      url "https://github.com/combinaut/ai-agent-orchestration/releases/download/v1.4.0/orch-aarch64-unknown-linux-gnu"
+      sha256 "3ba8edfaf6b49d38604dcb0bf0b95d2b621bd303c588e1e702a832fab0ccdbc1"
     end
     on_intel do
-      url "https://github.com/combinaut/ai-agent-orchestration/releases/download/v1.3.1/orch-x86_64-unknown-linux-gnu"
-      sha256 "52c3c190e9a70bb9e6d7158dbb3e2efe79b578fcf26809b138a10ebde5f44164"
+      url "https://github.com/combinaut/ai-agent-orchestration/releases/download/v1.4.0/orch-x86_64-unknown-linux-gnu"
+      sha256 "769679e02ece130d12b6293a44b0f580d29f0e68bc38a02b82e5d67ff37692af"
     end
   end
 
